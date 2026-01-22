@@ -32,6 +32,7 @@ public/          # Static assets
  │
 jest.config.js
 jest.setup.ts
+```
 
 ## Getting Started
 
